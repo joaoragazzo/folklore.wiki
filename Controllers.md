@@ -1,6 +1,6 @@
 # Controllers
 
-_Controllers _classes herdadas de `MonoBehaviour`, ou seja, que possuem os métodos implícitos `Update`, `Awake` e `Start`. Todos os _controllers_ são instanciados. Atualmente, existem 3 _Controllers_, só que o mesmo comportamento se repete para todos. Todos os controladores estão feitos seguindo o design pattern de [Singleton](https://refactoring.guru/pt-br/design-patterns/singleton), sendo que o objeto está sendo instanciado em uma variavel do mesmo tipo da classe sempre chamada `Stats`.
+_Controllers_ são classes herdadas de `MonoBehaviour`, ou seja, que possuem os métodos implícitos `Update`, `Awake` e `Start`. Todos os _controllers_ são instanciados dentro de um objeto vazio chamado _Controllers_ dentro da cena. Atualmente (06/11/2023), existem 3 _Controllers_, só que o mesmo comportamento de se interagir com eles se repete para todos. Todos os controladores estão feitos seguindo o design pattern de [Singleton](https://refactoring.guru/pt-br/design-patterns/singleton), sendo que o objeto está sendo instanciado em uma variável do mesmo tipo da classe sempre chamada `Stats`.
 
 Para interagir com um desses controladores, basta realizar uma chamada ao objeto pertencente a classe e realizar as mudanças/consultas necessárias. Exemplo
 
